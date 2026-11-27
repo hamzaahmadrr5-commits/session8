@@ -1,0 +1,117 @@
+:root {
+    --brand: #12546C;
+}
+
+body {
+    background-color: #F4F7F8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+    padding: 12px 20px;
+}
+
+.logo {
+    color: var(--brand);
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: #183B42;
+    text-decoration: none;
+    font-size: 18px;
+   
+}
+
+
+
+.intro {
+    text-align: center;
+    margin: 45px 0;
+}
+
+h1 {
+    color: #183B42;
+    font-size: 36px;
+    margin: 0 0 12px;
+}
+
+p {
+    color: #64748B;
+    line-height: 1.7;
+}
+
+/* Course Cards */
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 1 1 230px;
+    min-width: 0;
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 12px;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: right;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #E0F2F1;
+    color: var(--brand);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 15px;
+    
+}
+
+h2 {
+    color: #183B42;
+    font-size: 26px;
+    margin: 15px 0 8px;
+}
+
+.card p {
+    margin: 8px 0 20px;
+}
+
+button {
+    background-color: var(--brand);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 22px;
+    font-family: inherit;
+    font-size: 22px;
+    cursor: pointer;
+    max-width: 100%;
+}
