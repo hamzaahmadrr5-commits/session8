@@ -1,0 +1,107 @@
+:root {
+    --brand: #6D28D9;
+}
+
+body {
+    background-color: #F5F3FF;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Trainer Card */
+
+.card {
+    background-color: #FFFFFF;
+    max-width: 700px;
+    margin: 80px auto;
+    padding: 25px;
+    border: 1px solid #CBD5E1;
+    border-radius: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    box-sizing: border-box;
+}
+
+/* Trainer Image */
+
+.trainer-image {
+    width: 250px;
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+/* Trainer Information */
+
+.info {
+    flex: 1 1 280px;
+    min-width: 0;
+}
+
+h1 {
+    color: #183B42;
+    font-size: 40px;
+    margin: 0 0 8px;
+}
+
+h2 {
+    color: var(--brand);
+    font-size: 23px;
+    margin: 0 0 15px;
+}
+
+.description {
+    color: #64748B;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* Skills */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.skills span {
+    background-color: #EDE9FE;
+    color: var(--brand);
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+button {
+    border: 1px solid var(--brand);
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.primary {
+    background-color: var(--brand);
+    color: #FFFFFF;
+}
+
+.secondary {
+    background-color: #FFFFFF;
+    color: var(--brand);
+}
